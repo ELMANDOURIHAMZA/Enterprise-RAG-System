@@ -1,0 +1,78 @@
+# Git ignore patterns
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Ensure example env file is tracked
+.env.example
+
+# Data and models
+data/documents/*
+!data/documents/.gitkeep
+data/evaluation/*
+!data/evaluation/.gitkeep
+*.pdf
+*.pkl
+*.bin
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+
+# Logs
+*.log
+logs/
+
+# Qdrant
+qdrant_storage/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Next.js
+frontend-web/node_modules/
+frontend-web/.next/
+frontend-web/.turbo/
+frontend-web/out/
